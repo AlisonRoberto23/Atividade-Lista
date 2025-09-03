@@ -1,0 +1,23 @@
+/* Personalização do título */
+#titulo {
+    color: darkgreen;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Personalização da lista */
+.lista {
+    font-size: 18px;
+    color: #333;
+    list-style-type: square;
+    padding-left: 40px;
+}
+
+/* Personalização da imagem */
+.imagem {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    border-radius: 20px; /* deixa as bordas arredondadas */
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3); /* sombra */
+}
